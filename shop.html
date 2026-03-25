@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Varna Books</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased overflow-x-hidden pt-20">
+
+    <!-- Navbar Structure same as Index -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&q=80&w=100&h=100" alt="Logo" class="w-10 h-10 rounded-full border-2 border-[#FFB300] object-cover">
+                    <a href="index.html" class="dynamic-agency-name text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-[#FFB300] sinhala-text" style="cursor:none;">Varna Books</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Home</a>
+                        <a href="shop.html" class="text-[#FFB300] font-semibold text-lg hover:text-white transition-colors">Shop</a>
+                        <a href="about.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">About</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Contact</a>
+                        <a href="admin.html" class="text-gray-500 hover:text-[#FFB300] px-3 py-2 font-medium text-sm transition-colors border border-gray-700 rounded-full ml-4"><i class="fas fa-lock mr-1"></i> Admin</a>
+                    </div>
+                </div>
+                <!-- Mobile button -->
+                <div class="md:hidden flex items-center mt-2">
+                    <button id="mobile-menu-btn" class="text-white hover:text-[#FFB300] focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex flex-col items-center justify-center transform translate-x-full transition-transform duration-300 md:hidden">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-white hover:text-red-500 mb-8">
+            <i class="fas fa-times text-4xl"></i>
+        </button>
+        <div class="flex flex-col items-center space-y-8 text-2xl font-bold">
+            <a href="index.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Home</a>
+            <a href="shop.html" class="text-[#FFB300] hover:scale-110 transition-transform">Shop</a>
+            <a href="about.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">About</a>
+            <a href="contact.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Contact</a>
+            <a href="admin.html" class="text-gray-400 border border-gray-600 px-6 py-2 rounded-full text-lg mt-4 hover:border-[#FFB300] hover:text-[#FFB300]"><i class="fas fa-lock mr-2"></i>Admin</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <header class="py-20 bg-gradient-to-b from-[#0A0A0A] to-[#1a0f0f] text-center border-b border-gray-900 border-opacity-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-5xl font-extrabold text-white mb-4 sinhala-text tracking-wider animate-fade-in">Our Collection</h1>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto animate-fade-in delay-1">Explore our wide range of premium coloring and art books curated for the Sri Lankan soul.</p>
+        </div>
+    </header>
+
+    <!-- Shop Grid -->
+    <main class="py-16 min-h-screen bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="all-products" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Data loaded via app.js -->
+            </div>
+        </div>
+
+        <!-- Decorative background elements -->
+        <div class="absolute top-1/2 left-0 w-64 h-64 bg-[#800000] rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="dynamic-agency-name text-2xl font-bold text-white mb-4 sinhala-text"></h3>
+            <p class="text-gray-400 max-w-xl mx-auto mb-8">Bringing colors to life in Sri Lanka.</p>
+            <div class="border-t border-gray-800 pt-8 text-gray-600 text-sm">
+                &copy; <span id="year"></span> <span class="dynamic-agency-name"></span>. Crafted by Your Digital Marketing Agency.
+            </div>
+        </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

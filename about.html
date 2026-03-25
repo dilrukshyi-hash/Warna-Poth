@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Varna Books</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased overflow-x-hidden pt-20">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&q=80&w=100&h=100" alt="Logo" class="w-10 h-10 rounded-full border-2 border-[#FFB300] object-cover">
+                    <a href="index.html" class="dynamic-agency-name text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-[#FFB300] sinhala-text" style="cursor:none;">Varna Books</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Home</a>
+                        <a href="shop.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Shop</a>
+                        <a href="about.html" class="text-[#FFB300] font-semibold text-lg hover:text-white transition-colors">About</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Contact</a>
+                        <a href="admin.html" class="text-gray-500 hover:text-[#FFB300] px-3 py-2 font-medium text-sm transition-colors border border-gray-700 rounded-full ml-4"><i class="fas fa-lock mr-1"></i> Admin</a>
+                    </div>
+                </div>
+                <!-- Mobile button -->
+                <div class="md:hidden flex items-center mt-2">
+                    <button id="mobile-menu-btn" class="text-white hover:text-[#FFB300] focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex flex-col items-center justify-center transform translate-x-full transition-transform duration-300 md:hidden">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-white hover:text-red-500 mb-8">
+            <i class="fas fa-times text-4xl"></i>
+        </button>
+        <div class="flex flex-col items-center space-y-8 text-2xl font-bold">
+            <a href="index.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Home</a>
+            <a href="shop.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Shop</a>
+            <a href="about.html" class="text-[#FFB300] hover:scale-110 transition-transform">About</a>
+            <a href="contact.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Contact</a>
+            <a href="admin.html" class="text-gray-400 border border-gray-600 px-6 py-2 rounded-full text-lg mt-4 hover:border-[#FFB300] hover:text-[#FFB300]"><i class="fas fa-lock mr-2"></i>Admin</a>
+        </div>
+    </div>
+
+    <main class="py-24 bg-black min-h-screen relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="animate-fade-in relative">
+                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-[#800000] rounded-full filter blur-[50px] opacity-40"></div>
+                    <img src="https://images.unsplash.com/photo-1581022295087-35e5d710fe20?auto=format&fit=crop&q=80&w=800&h=1000" alt="Art Workshop" class="rounded-2xl shadow-2xl border border-gray-800 object-cover w-full h-[600px] hover:scale-[1.02] transition-transform duration-700">
+                    <div class="absolute -bottom-10 -right-10 bg-glass p-6 rounded-xl border border-gray-700 shadow-2xl glass hidden md:block">
+                        <p class="text-3xl font-bold text-[#FFB300] sinhala-text mb-1">100%</p>
+                        <p class="text-sm font-bold text-white tracking-widest uppercase">Local Talent</p>
+                    </div>
+                </div>
+
+                <div class="animate-fade-in delay-1">
+                    <h2 class="text-smt text-[#FFB300] font-bold tracking-widest uppercase mb-2">Our Story</h2>
+                    <h1 class="text-5xl font-extrabold text-white mb-6 sinhala-text" style="line-height: 1.2;">Beyond the Pages</h1>
+                    <div class="w-16 h-1 bg-gradient-to-r from-[#800000] to-[#FFB300] mb-8 rounded-full"></div>
+                    
+                    <p id="about-text" class="text-xl text-gray-300 mb-8 leading-relaxed font-light">
+                        <!-- Dynamic about text injected here -->
+                        Loading our story...
+                    </p>
+                    
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-[#FFB300] mt-1.5 mr-4 text-xl"></i>
+                            <span class="text-gray-300 text-lg">Curated traditional & modern artistic designs.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-[#FFB300] mt-1.5 mr-4 text-xl"></i>
+                            <span class="text-gray-300 text-lg">High-quality paper materials optimized for watercolor and pencils.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-[#FFB300] mt-1.5 mr-4 text-xl"></i>
+                            <span class="text-gray-300 text-lg">Empowering local Sri Lankan artists.</span>
+                        </li>
+                    </ul>
+
+                    <a href="contact.html" class="inline-block px-8 py-4 bg-transparent border-2 border-[#800000] text-white hover:bg-[#800000] font-bold rounded-lg transition-all duration-300" style="cursor:none;">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer minified structure -->
+    <footer class="glass border-t border-gray-800 py-8 text-center"><p class="text-gray-600">&copy; <span id="year"></span> <span class="dynamic-agency-name"></span></p></footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varna Books | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+        <h2 class="text-[#FFB300] mt-6 text-xl font-bold tracking-widest uppercase animate-pulse sinhala-text shadow-lg">වර්ණ <span class="text-white font-sans">Books</span></h2>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&q=80&w=100&h=100" alt="Logo" class="w-10 h-10 rounded-full border-2 border-[#FFB300] object-cover">
+                    <a href="index.html" class="dynamic-agency-name text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-[#FFB300] sinhala-text" style="cursor:none;">Varna Books</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-[#FFB300] font-semibold text-lg hover:text-white transition-colors">Home</a>
+                        <a href="shop.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Shop</a>
+                        <a href="about.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">About</a>
+                        <a href="contact.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Contact</a>
+                        <a href="admin.html" class="text-gray-500 hover:text-[#FFB300] px-3 py-2 font-medium text-sm transition-colors border border-gray-700 rounded-full ml-4"><i class="fas fa-lock mr-1"></i> Admin</a>
+                    </div>
+                </div>
+                <!-- Mobile button -->
+                <div class="md:hidden flex items-center mt-2">
+                    <button id="mobile-menu-btn" class="text-white hover:text-[#FFB300] focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex flex-col items-center justify-center transform translate-x-full transition-transform duration-300 md:hidden">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-white hover:text-red-500 mb-8">
+            <i class="fas fa-times text-4xl"></i>
+        </button>
+        <div class="flex flex-col items-center space-y-8 text-2xl font-bold">
+            <a href="index.html" class="text-[#FFB300] hover:scale-110 transition-transform">Home</a>
+            <a href="shop.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Shop</a>
+            <a href="about.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">About</a>
+            <a href="contact.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Contact</a>
+            <a href="admin.html" class="text-gray-400 border border-gray-600 px-6 py-2 rounded-full text-lg mt-4 hover:border-[#FFB300] hover:text-[#FFB300]"><i class="fas fa-lock mr-2"></i>Admin</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-bg min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight mb-6 animate-fade-in sinhala-text">
+                    <span class="block text-white mb-2 font-serif">Sri Lankan Art</span>
+                    <span class="block bg-clip-text text-transparent bg-gradient-to-r from-[#800000] via-red-500 to-[#FFB300] py-2">& Inspiration</span>
+                </h1>
+                <p id="hero-subtitle" class="mt-8 max-w-2xl mx-auto text-xl md:text-2xl text-gray-300 animate-fade-in delay-1 font-light tracking-wide">
+                    <!-- Dynamic Subtitle -->
+                </p>
+                <div class="mt-12 flex flex-col sm:flex-row justify-center gap-6 animate-fade-in delay-2">
+                    <a href="shop.html" class="px-8 py-4 bg-gradient-to-r from-[#800000] to-red-700 hover:from-red-700 hover:to-[#800000] text-white text-lg font-bold rounded-full shadow-[0_0_30px_rgba(128,0,0,0.4)] transition-all duration-300 transform hover:scale-105" style="cursor:none;">
+                        Explore Collection
+                    </a>
+                    <a href="about.html" class="px-8 py-4 bg-transparent border-2 border-[#FFB300] text-[#FFB300] hover:bg-[#FFB300] hover:text-black text-lg font-bold rounded-full transition-all duration-300 transform hover:scale-105" style="cursor:none;">
+                        Our Story
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative Elements -->
+        <div class="glow-orb w-[600px] h-[600px] bg-[#800000] -top-20 -left-20 opacity-40"></div>
+        <div class="glow-orb w-[400px] h-[400px] bg-[#FFB300] top-1/2 right-0 opacity-20 animation-delay-2000"></div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-container text-white text-lg font-bold tracking-widest uppercase">
+        <div class="marquee-content text-[#FFB300]">
+            <span class="mx-6"><i class="fas fa-palette mr-2"></i> Premium Sri Lankan Art</span> &bull; 
+            <span class="mx-6 text-white"><i class="fas fa-book-open mr-2 text-[#800000]"></i> Exclusive Coloring Books</span> &bull; 
+            <span class="mx-6"><i class="fas fa-crown mr-2"></i> Elite Quality</span> &bull; 
+            <span class="mx-6 text-white"><i class="fas fa-heart mr-2 text-red-600"></i> Local Masterpieces</span> &bull; 
+            <span class="mx-6"><i class="fas fa-palette mr-2"></i> Premium Sri Lankan Art</span> &bull; 
+            <span class="mx-6 text-white"><i class="fas fa-book-open mr-2 text-[#800000]"></i> Exclusive Coloring Books</span> &bull; 
+            <span class="mx-6"><i class="fas fa-crown mr-2"></i> Elite Quality</span> &bull; 
+            <span class="mx-6 text-white"><i class="fas fa-heart mr-2 text-red-600"></i> Local Masterpieces</span>
+        </div>
+    </div>
+
+    <!-- Featured Products -->
+    <section class="py-24 bg-black relative border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 sinhala-text">Featured Masterpieces</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-[#800000] to-[#FFB300] mx-auto rounded-full"></div>
+            </div>
+            
+            <div id="featured-products" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Dynamic Content Loading... -->
+            </div>
+            
+            <div class="text-center mt-20 pb-10">
+                <a href="shop.html" class="inline-flex items-center text-[#FFB300] hover:text-white font-bold text-xl transition-all group border-b border-[#FFB300] hover:border-white pb-1" style="cursor:none;">
+                    View All Books <i class="fas fa-arrow-right ml-3 transform group-hover:translate-x-3 transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="dynamic-agency-name text-3xl font-bold text-white mb-6 sinhala-text"></h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed">Promoting authentic Sri Lankan art, exquisite coloring books, and rich artistic heritage to the global stage.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center text-gray-400 hover:bg-[#800000] hover:text-white transition-all transform hover:-translate-y-1"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center text-gray-400 hover:bg-[#800000] hover:text-white transition-all transform hover:-translate-y-1"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center text-gray-400 hover:bg-[#800000] hover:text-white transition-all transform hover:-translate-y-1"><i class="fab fa-whatsapp text-xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-6 uppercase tracking-wider text-[#FFB300]">Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-[#800000]"></i> Home</a></li>
+                        <li><a href="shop.html" class="text-gray-400 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-[#800000]"></i> Our Shop</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-[#800000]"></i> About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-[#800000]"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-6 uppercase tracking-wider text-[#FFB300]">Contact Us</h4>
+                    <ul class="space-y-5">
+                        <li class="flex items-center text-gray-400">
+                            <i class="fas fa-phone-alt w-8 text-xl text-[#800000]"></i>
+                            <span class="dynamic-phone font-mono text-lg text-white"></span>
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i class="fas fa-envelope w-8 text-xl text-[#800000]"></i>
+                            <span class="dynamic-email text-white"></span>
+                        </li>
+                        <li class="flex items-start text-gray-400">
+                            <i class="fas fa-map-marker-alt w-8 mt-1 text-xl text-[#800000]"></i>
+                            <span class="text-white">Colombo 07, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+                <p>&copy; <span id="year"></span> <span class="dynamic-agency-name"></span>. All rights reserved.</p>
+                <p class="mt-2 md:mt-0">Powered by Your Digital Marketing Agency</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

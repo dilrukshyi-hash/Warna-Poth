@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Varna Books</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased bg-[#0A0A0A] text-gray-200">
+
+    <div id="notification" class="fixed top-4 right-4 text-white px-6 py-3 rounded shadow-xl z-50 hidden font-bold transition-all transform z-[9999]"></div>
+
+    <!-- Admin Topbar -->
+    <div class="glass border-b border-gray-800 p-4 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-hammer text-[#FFB300] text-2xl"></i>
+                <h1 class="text-2xl font-bold text-white tracking-widest uppercase">Admin Dashboard</h1>
+            </div>
+            <a href="index.html" class="px-4 py-2 border border-[#800000] text-[#800000] hover:bg-[#800000] hover:text-white rounded transition-colors text-sm font-bold" style="cursor:none;">
+                Back to Site <i class="fas fa-external-link-alt ml-2"></i>
+            </a>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
+        
+        <!-- Site Settings -->
+        <div class="lg:col-span-1">
+            <div class="glass rounded-xl border border-gray-800 p-6 sticky top-24">
+                <h2 class="text-xl font-bold mb-6 text-white border-b border-gray-800 pb-2"><i class="fas fa-cog text-gray-400 mr-2"></i> Site Details</h2>
+                <form id="settings-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Business Name</label>
+                        <input type="text" id="set-name" class="w-full bg-[#111] border border-gray-700 rounded p-2 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Hero Subtitle</label>
+                        <input type="text" id="set-subtitle" class="w-full bg-[#111] border border-gray-700 rounded p-2 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Contact Phone</label>
+                        <input type="text" id="set-phone" class="w-full bg-[#111] border border-gray-700 rounded p-2 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Contact Email</label>
+                        <input type="email" id="set-email" class="w-full bg-[#111] border border-gray-700 rounded p-2 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">About Us Text</label>
+                        <textarea id="set-about" rows="4" class="w-full bg-[#111] border border-gray-700 rounded p-2 text-white focus:border-[#FFB300] outline-none" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-green-700 hover:bg-green-600 text-white font-bold py-3 rounded transition-colors uppercase text-sm" style="cursor:none;">
+                        Save Settings
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Manage Products -->
+        <div class="lg:col-span-2 space-y-8">
+            
+            <div class="glass rounded-xl border border-gray-800 p-6">
+                <h2 id="form-title" class="text-xl font-bold mb-6 text-white border-b border-gray-800 pb-2"><i class="fas fa-plus text-gray-400 mr-2"></i> Add New Product / Book</h2>
+                <form id="product-form" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input type="hidden" id="prod-id">
+                    <div class="md:col-span-2">
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Product Name</label>
+                        <input type="text" id="prod-name" class="w-full bg-[#111] border border-gray-700 rounded p-3 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Price (LKR)</label>
+                        <input type="number" id="prod-price" class="w-full bg-[#111] border border-gray-700 rounded p-3 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Category</label>
+                        <select id="prod-category" class="w-full bg-[#111] border border-gray-700 rounded p-3 text-white focus:border-[#FFB300] outline-none" required>
+                            <option value="Coloring">Coloring</option>
+                            <option value="Painting">Painting</option>
+                            <option value="Art">Art</option>
+                            <option value="Sketching">Sketching</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Image URL</label>
+                        <input type="url" id="prod-image" placeholder="https://source.unsplash.com/..." class="w-full bg-[#111] border border-gray-700 rounded p-3 text-white focus:border-[#FFB300] outline-none" required>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-xs uppercase text-gray-500 mb-1 font-bold">Description</label>
+                        <textarea id="prod-desc" rows="3" class="w-full bg-[#111] border border-gray-700 rounded p-3 text-white focus:border-[#FFB300] outline-none" required></textarea>
+                    </div>
+                    <div class="md:col-span-2 mt-2">
+                        <button type="submit" id="btn-submit-prod" class="bg-[#800000] hover:bg-red-700 text-white font-bold py-3 px-8 rounded transition-colors uppercase text-sm w-full md:w-auto" style="cursor:none;">
+                            Add Product
+                        </button>
+                        <button type="button" onclick="document.getElementById('product-form').reset(); document.getElementById('prod-id').value=''; document.getElementById('form-title').textContent='Add New Product'; document.getElementById('btn-submit-prod').textContent='Add Product';" class="text-gray-500 hover:text-white ml-4 text-sm underline" style="cursor:none;">Cancel / Clear</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="glass rounded-xl border border-gray-800 p-6">
+                <h2 class="text-xl font-bold mb-6 text-white border-b border-gray-800 pb-2"><i class="fas fa-list text-gray-400 mr-2"></i> Current Inventory</h2>
+                <div id="admin-product-list" class="space-y-4 max-h-[600px] overflow-y-auto pr-2">
+                    <!-- Products dynamically loaded here via app.js Admin logic -->
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

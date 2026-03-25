@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Varna Books</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased overflow-x-hidden pt-20">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&q=80&w=100&h=100" alt="Logo" class="w-10 h-10 rounded-full border-2 border-[#FFB300] object-cover">
+                    <a href="index.html" class="dynamic-agency-name text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-[#FFB300] sinhala-text" style="cursor:none;">Varna Books</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Home</a>
+                        <a href="shop.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">Shop</a>
+                        <a href="about.html" class="text-gray-300 hover:text-[#FFB300] px-3 py-2 font-medium text-lg transition-colors">About</a>
+                        <a href="contact.html" class="text-[#FFB300] font-semibold text-lg hover:text-white transition-colors">Contact</a>
+                        <a href="admin.html" class="text-gray-500 hover:text-[#FFB300] px-3 py-2 font-medium text-sm transition-colors border border-gray-700 rounded-full ml-4"><i class="fas fa-lock mr-1"></i> Admin</a>
+                    </div>
+                </div>
+                <!-- Mobile button -->
+                <div class="md:hidden flex items-center mt-2">
+                    <button id="mobile-menu-btn" class="text-white hover:text-[#FFB300] focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex flex-col items-center justify-center transform translate-x-full transition-transform duration-300 md:hidden">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-white hover:text-red-500 mb-8">
+            <i class="fas fa-times text-4xl"></i>
+        </button>
+        <div class="flex flex-col items-center space-y-8 text-2xl font-bold">
+            <a href="index.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Home</a>
+            <a href="shop.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">Shop</a>
+            <a href="about.html" class="text-white hover:text-[#FFB300] hover:scale-110 transition-transform">About</a>
+            <a href="contact.html" class="text-[#FFB300] hover:scale-110 transition-transform">Contact</a>
+            <a href="admin.html" class="text-gray-400 border border-gray-600 px-6 py-2 rounded-full text-lg mt-4 hover:border-[#FFB300] hover:text-[#FFB300]"><i class="fas fa-lock mr-2"></i>Admin</a>
+        </div>
+    </div>
+
+    <main class="py-24 bg-black min-h-screen relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-5xl font-extrabold text-white mb-4 sinhala-text">Get In Touch</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-[#800000] to-[#FFB300] mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">Have a question about our collections or want to place a bulk order? We'd love to hear from you.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="glass p-10 rounded-2xl border border-gray-800 animate-fade-in delay-1">
+                    <h3 class="text-3xl font-bold text-white mb-8 border-b border-gray-800 pb-4 sinhala-text text-[#FFB300]">Contact Information</h3>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-6">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#800000] to-red-900 flex items-center justify-center flex-shrink-0 shadow-lg">
+                                <i class="fas fa-phone-alt text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 font-semibold mb-1 uppercase tracking-wider text-sm">Call Us</h4>
+                                <p class="dynamic-phone text-2xl text-white font-mono"></p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-6">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#800000] to-red-900 flex items-center justify-center flex-shrink-0 shadow-lg">
+                                <i class="fas fa-envelope text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 font-semibold mb-1 uppercase tracking-wider text-sm">Email Us</h4>
+                                <p class="dynamic-email text-xl text-white"></p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-6">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#800000] to-red-900 flex items-center justify-center flex-shrink-0 shadow-lg">
+                                <i class="fas fa-map-marker-alt text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 font-semibold mb-1 uppercase tracking-wider text-sm">Visit Us</h4>
+                                <p class="text-xl text-white leading-relaxed">Artistic Avenue,<br>Colombo 07,<br>Sri Lanka</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass p-10 rounded-2xl border border-gray-800 animate-fade-in delay-2">
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully! (Demo)');" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Your Name</label>
+                            <input type="text" class="w-full bg-[#111] border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FFB300] focus:ring-1 focus:ring-[#FFB300] transition-colors" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Email Address</label>
+                            <input type="email" class="w-full bg-[#111] border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FFB300] focus:ring-1 focus:ring-[#FFB300] transition-colors" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Message</label>
+                            <textarea rows="4" class="w-full bg-[#111] border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#FFB300] focus:ring-1 focus:ring-[#FFB300] transition-colors" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-[#800000] to-red-700 hover:from-[#FFB300] hover:to-yellow-500 text-white hover:text-black font-bold py-4 rounded-lg transition-all duration-300 shadow-lg text-lg uppercase tracking-wide" style="cursor:none;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="glass border-t border-gray-800 py-6 text-center text-sm"><p class="text-gray-500">&copy; <span id="year"></span> <span class="dynamic-agency-name"></span></p></footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
